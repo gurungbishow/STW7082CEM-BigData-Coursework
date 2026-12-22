@@ -18,7 +18,6 @@ derby.log
 # Keep exact raw dataset snapshot (32.43 MiB) tracked via Git / GitHub Desktop
 !data/raw/complete_series.csv
 !data/raw/DATASET_INFO.md
-!data/raw/.gitkeep
 
 # OS & Office temp files
 .DS_Store
