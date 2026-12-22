@@ -30,7 +30,7 @@
 │   ├── 05_regression_modelling_and_evaluation.ipynb
 │   └── 06_supplementary_ml_diagnostics.ipynb
 ├── data/
-│   ├── raw/                  # DATASET_INFO.md with direct URL & SHA-256 (32.43 MB CSV omitted)
+│   ├── raw/                  # complete_series.csv (221,263 x 38, 32.43 MiB) + DATASET_INFO.md
 │   └── processed/            # Unstacked Parquet outputs & feature_config.json (31 files)
 ├── models/                   # 8 fitted Spark MLlib PipelineModels + benchmark_results.json
 ├── tableau_exports/          # 8 PySpark-exported CSVs + STW7082CEM_Poverty_Inequality.twbx
@@ -42,12 +42,13 @@
 ## Dataset Provenance
 
 - **Source:** World Bank Poverty and Inequality Platform (PIP) Complete Series (`v2026-09-22`), redistributed by Our World in Data
-- **Direct CSV URL:** https://catalog.ourworldindata.org/wb/world_bank_pip/complete_series.csv
+- **Original CSV URL (archived 17 Dec 2026, now HTTP 404):** https://catalog.ourworldindata.org/wb/world_bank_pip/complete_series.csv
+- **Live OWID Parquet Mirror (`227,325 × 38`, `+6,062` rows from new `$8.30–$30/day` band):** https://catalog.ourworldindata.org/garden/wb/2026-09-22/world_bank_pip/complete_series.parquet
 - **Raw Dimensions:** `221,263` rows × `38` columns (`34,000,969` bytes / `32.43 MiB`)
 - **SHA-256:** `99828cca5a647340c9e45e8b846109752d79cd9a7af400a710dcaefc9e2917ae`
 - **Analytical Dataset:** `2,587` country-year-welfare surveys (`183` entities, `172` country groups), retaining `32` of `38` original attributes (`84.21%`)
 
-The raw `32.43 MiB` CSV is not committed directly so the repository stays under GitHub's 25 MB web-upload limit. See [`data/raw/DATASET_INFO.md`](data/raw/DATASET_INFO.md) to download and verify it before re-running notebooks `01`–`06`.
+The exact `221,263 × 38` raw CSV snapshot is included in [`data/raw/complete_series.csv`](data/raw/complete_series.csv) for full reproducibility (push with Git or GitHub Desktop, as it exceeds GitHub's 25 MB web-upload cap). See [`data/raw/DATASET_INFO.md`](data/raw/DATASET_INFO.md) for checksum verification and upstream source links.
 
 ## Held-Out Regression Benchmark (`n = 517` Unseen Test Surveys, 35 Country Groups)
 
@@ -66,7 +67,7 @@ Country-grouped split (`seed = 7082`): `2,070` training surveys (`80.02%`, `137`
 
 ## Reproducing the Pipeline
 
-1. **Download raw CSV** into `data/raw/complete_series.csv` (see `data/raw/DATASET_INFO.md`).
+1. **Verify raw CSV** at `data/raw/complete_series.csv` (already included; see `data/raw/DATASET_INFO.md` for SHA-256 checksum).
 2. **Install Python dependencies:**
    ```powershell
    pip install -r requirements.txt
