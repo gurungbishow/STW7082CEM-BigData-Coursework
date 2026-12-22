@@ -1,5 +1,5 @@
 # STW7082CEM Big Data Management and Data Visualisation
-# Verified local environment on BG-LENOVO:
+# Environment (BG-LENOVO):
 # - Python 3.15.2
 # - Oracle Java 25.0.5.1 (JAVA_HOME=C:\Java)
 # - Apache Spark / PySpark 4.3.0 (SPARK_HOME=C:\Spark, loaded via C:\Spark\python)
@@ -17,8 +17,3 @@ nbconvert==7.18.0
 numpy==2.5.5
 matplotlib==3.11.2
 pillow==13.0.0
-
-# Optional document generation utilities used outside the PySpark pipeline
-python-docx==1.2.0
-lxml==6.2.1
-xlsxwriter==3.3.5

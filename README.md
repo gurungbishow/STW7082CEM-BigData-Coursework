@@ -2,12 +2,9 @@
 
 **Module:** STW7082CEM — Big Data Management and Data Visualisation (September Intake 2026 – Regular)  
 **Student:** Bishow Gurung (ID: 17624457)  
-**Programme:** MSc Data Science and Computational Intelligence (Softwarica College of IT & E-Commerce / Coventry University)  
-**Authoring Host:** `BG-LENOVO` (Windows 11, 20 logical CPUs, 15.73 GB RAM)
+**Programme:** MSc Data Science and Computational Intelligence (Softwarica College of IT & E-Commerce / Coventry University)
 
-> **Purpose:** Supporting code, processed outputs, fitted Spark MLlib models, Tableau Public workbook, and local execution evidence for the STW7082CEM coursework submission. Confidential module briefs and draft documents are intentionally excluded.
-
-## Verified Local Environment (`BG-LENOVO`)
+## Environment (`BG-LENOVO`)
 
 | Component | Version / Configuration |
 | :--- | :--- |
