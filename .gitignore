@@ -1,0 +1,27 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Spark & Hadoop local temp artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+._SUCCESS.crc
+
+# Raw CSV omitted from web uploads (see data/raw/DATASET_INFO.md)
+data/raw/*.csv
+!data/raw/.gitkeep
+!data/raw/DATASET_INFO.md
+
+# OS & Office temp files
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx

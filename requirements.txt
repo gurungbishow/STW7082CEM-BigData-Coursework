@@ -1,0 +1,24 @@
+# STW7082CEM Big Data Management and Data Visualisation
+# Verified local environment on BG-LENOVO:
+# - Python 3.15.2
+# - Oracle Java 25.0.5.1 (JAVA_HOME=C:\Java)
+# - Apache Spark / PySpark 4.3.0 (SPARK_HOME=C:\Spark, loaded via C:\Spark\python)
+# - Hadoop Windows binaries (HADOOP_HOME=C:\Hadoop)
+
+# Jupyter Notebook runtime & execution
+ipykernel==7.4.0
+notebook==7.6.6
+jupyterlab==4.6.7
+nbformat==5.11.1
+nbclient==0.11.0
+nbconvert==7.18.0
+
+# Numerical & supplementary ML diagnostic plotting (notebook 06)
+numpy==2.5.5
+matplotlib==3.11.2
+pillow==13.0.0
+
+# Optional document generation utilities used outside the PySpark pipeline
+python-docx==1.2.0
+lxml==6.2.1
+xlsxwriter==3.3.5

@@ -1,0 +1,9 @@
+config,config_label,model_name,role,feature_count,best_params,train_time_sec,predict_time_sec,train_rmse,test_rmse,test_mae,test_r2,model_path,is_best_overall
+Config A,Inequality Only (29),Linear Regression,Baseline,29,"elasticNetParam=0.5, maxIter=200, regParam=1.0",44.29,0.489,16.732,13.6963,8.3553,0.3007,models/config_a_linear_regression,No
+Config B,Inequality + Welfare (38),Linear Regression,Baseline,38,"elasticNetParam=0.5, maxIter=200, regParam=0.1",28.11,0.441,6.4762,5.4053,4.1255,0.8911,models/config_b_linear_regression,No
+Config A,Inequality Only (29),Decision Tree,Comparison 1,29,"maxDepth=3, minInstancesPerNode=5",31.41,0.557,15.4933,13.3334,7.8142,0.3372,models/config_a_decision_tree,No
+Config B,Inequality + Welfare (38),Decision Tree,Comparison 1,38,"maxDepth=7, minInstancesPerNode=5",28.97,0.318,1.4617,2.0638,0.9268,0.9841,models/config_b_decision_tree,No
+Config A,Inequality Only (29),Random Forest,Comparison 2,29,"featureSubsetStrategy=auto, maxDepth=5, minInstancesPerNode=5, numTrees=120, subsamplingRate=1.0",87.9,0.481,13.7431,12.8755,6.7989,0.382,models/config_a_random_forest,No
+Config B,Inequality + Welfare (38),Random Forest,Comparison 2,38,"featureSubsetStrategy=auto, maxDepth=8, minInstancesPerNode=5, numTrees=60, subsamplingRate=1.0",81.09,0.417,1.0895,1.6329,0.6715,0.9901,models/config_b_random_forest,Yes
+Config A,Inequality Only (29),Gradient-Boosted Trees,Comparison 3,29,"featureSubsetStrategy=all, maxDepth=3, maxIter=25, minInstancesPerNode=5, stepSize=0.1, subsamplingRate=0.8",223.18,0.398,13.287,13.002,6.8293,0.3698,models/config_a_gradient_boosted_trees,No
+Config B,Inequality + Welfare (38),Gradient-Boosted Trees,Comparison 3,38,"featureSubsetStrategy=all, maxDepth=4, maxIter=45, minInstancesPerNode=5, stepSize=0.1, subsamplingRate=0.8",243.34,0.834,1.3133,1.8724,0.9099,0.9869,models/config_b_gradient_boosted_trees,No
